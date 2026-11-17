@@ -6,7 +6,23 @@ const routes = [
   'en/',
   'es/',
   ...['en', 'es'].flatMap((lang) =>
-    ['blog/', 'work/smart-cities/', 'work/abitab/', 'work/tropix/'].map((route) => lang + '/' + route)
+    [
+      'blog/',
+      'work/',
+      ...[
+        'smart-cities',
+        'abitab',
+        'tropix',
+        'dip-mariel',
+        'national-botanical-garden',
+        'congreso-universidad',
+        'minal',
+        'ciarp',
+        'ujatc',
+        'jit',
+        'la-estancia',
+      ].map((slug) => 'work/' + slug + '/'),
+    ].map((route) => lang + '/' + route)
   ),
 ];
 let checks = 0;
@@ -21,6 +37,17 @@ for (const route of routes) {
   assert.match(html, /hreflang="en"/);
   assert.match(html, /hreflang="es"/);
   checks += 2;
+  if (route === 'en/work/' || route === 'es/work/') {
+    assert.ok(html.includes('id="web"') && html.includes('id="mobile"'), 'Development categories missing');
+    assert.equal((html.match(/<article(?:\s|>)/g) || []).length, 11, 'Web catalogue has 11 cases');
+    checks += 2;
+  }
+  for (const match of html.matchAll(/<img[^>]+src="([^"]+)"/g)) {
+    if (match[1].startsWith('/')) {
+      assert.ok((await stat(path.join(root, match[1]))).size > 0, 'Missing image');
+      checks++;
+    }
+  }
   assert.ok(!html.includes('Writing starts here') && !html.includes('La escritura empieza aquí'), 'Draft leaked');
   checks++;
   for (const match of html.matchAll(/href="([^"]+)"/g)) {

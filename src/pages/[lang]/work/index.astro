@@ -1,0 +1,55 @@
+---
+import Layout from '~/layouts/PortfolioLayout.astro';
+import ProjectVisual from '~/components/portfolio/ProjectVisual.astro';
+import { copy, languages, projects, type Language } from '~/data/portfolio';
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Language;
+const t = copy[lang];
+---
+
+<Layout lang={lang} title="Development — Osvaldo Cintra García" description={t.developmentIntro}>
+  <section class="detail-hero container">
+    <p class="eyebrow light">Web & Mobile</p><h1>Development</h1><p class="detail-intro">{t.developmentIntro}</p><nav
+      class="development-nav"
+      aria-label="Development"
+    >
+      <a href="#web">Web</a><a href="#mobile">Mobile</a>
+    </nav>
+  </section>
+  <div class="light-shell">
+    <section id="web" class="section container">
+      <div class="section-heading"><p class="eyebrow">Development</p><h2>Web</h2></div><p class="mobile-coming">
+        {t.webIntro}
+      </p>
+      <div class="development-grid">
+        {
+          projects.map((project) => (
+            <article>
+              <>
+                <a href={`/${lang}/work/${project.slug}/`}>
+                  <>
+                    <ProjectVisual project={project} lang={lang} id={'catalog-' + project.slug} />
+                    <h3>{project.name}</h3>
+                    <p>{project[lang].summary}</p>
+                  </>
+                </a>
+                <div class="skill-tags">
+                  {project.stack.slice(0, 4).map((item) => (
+                    <span>{item}</span>
+                  ))}
+                </div>
+              </>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+    <section id="mobile" class="section container">
+      <div class="section-heading"><p class="eyebrow">Development</p><h2>Mobile</h2></div><p class="mobile-coming">
+        {t.mobileIntro}
+      </p>
+    </section>
+  </div>
+</Layout>

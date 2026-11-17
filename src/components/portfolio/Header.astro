@@ -13,11 +13,7 @@ const destinations = ['work', 'about', 'services', 'experience', 'journal'];
 ---
 
 <header class="site-header">
-  <a
-    href={`/${lang}/`}
-    class="brand"
-    aria-label={lang === 'en' ? 'Osvaldo Cintra García — Home' : 'Osvaldo Cintra García — Inicio'}
-  >
+  <a href={`/${lang}/`} class="brand" aria-label={t.homeLabel}>
     <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"
       ><path d="m16 3 11 6.5v13L16 29 5 22.5v-13Z" stroke="currentColor" stroke-width="2.5"></path><path
         d="m12 11 7 5-7 5"
@@ -26,7 +22,7 @@ const destinations = ['work', 'about', 'services', 'experience', 'journal'];
     >
     <span>Osvaldo<span class="brand-dot">.</span></span>
   </a>
-  <nav id="portfolio-nav" class="navigation" aria-label={lang === 'en' ? 'Main navigation' : 'Navegación principal'}>
+  <nav id="portfolio-nav" class="navigation" aria-label={t.navigationLabel}>
     {t.nav.map((label, i) => <a href={`/${lang}/#${destinations[i]}`}>{label}</a>)}
   </nav>
   <div class="header-actions">

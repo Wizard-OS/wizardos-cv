@@ -1811,3 +1811,47 @@ h4 {
 body:has(.site-header:not([data-menu-ready])) :is(.gallery-controls, .copy-email, .process-tabs) {
   display: none;
 }
+
+.development-nav {
+  display: flex;
+  gap: 24px;
+  margin: 28px 0;
+  font-size: 18px;
+}
+.development-nav a {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.development-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 32px;
+  margin-top: 48px;
+}
+.development-grid h3 {
+  font-size: 25px;
+  margin: 20px 0 12px;
+}
+.development-grid p,
+.mobile-coming {
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 20px 0;
+}
+.development-grid .skill-tags {
+  margin-top: 20px;
+}
+.archive-gallery {
+  padding-bottom: 60px;
+}
+.archive-gallery h2 {
+  margin-bottom: 24px;
+}
+.project-list + .button {
+  margin-top: 36px;
+}
+@media (max-width: 800px) {
+  .development-grid {
+    grid-template-columns: 1fr;
+  }
+}

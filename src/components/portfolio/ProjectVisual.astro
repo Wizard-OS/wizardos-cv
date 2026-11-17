@@ -1,0 +1,47 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import ProjectArt from './ProjectArt.astro';
+import { copy, archiveImages, type Project, type Language } from '~/data/portfolio';
+interface Props {
+  project: Project;
+  lang: Language;
+  id: string;
+  full?: boolean;
+  imageIndex?: number;
+}
+const { project, lang, id, full = false, imageIndex = 0 } = Astro.props;
+const asset = archiveImages[project.slug]?.[imageIndex];
+const images = import.meta.glob<{ default: ImageMetadata }>('/src/assets/images/projects/*.jpg', { eager: true });
+const src = asset && images['/src/assets/images/projects/' + asset.id + '.jpg']?.default;
+---
+
+{
+  src ? (
+    <Image
+      src={src}
+      alt={asset.title + copy[lang].archiveAlt}
+      widths={full ? [600, 1000, 1400] : [400, 700, 1000]}
+      sizes="(max-width: 800px) 90vw, 1000px"
+      format="webp"
+      class:list={['archive-image', { 'archive-full': full }]}
+      loading="lazy"
+    />
+  ) : (
+    <ProjectArt kind={project.kind} id={id} />
+  )
+}
+<style>
+  .archive-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.4;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 14px;
+  }
+  .archive-full {
+    aspect-ratio: auto;
+    height: auto;
+  }
+</style>

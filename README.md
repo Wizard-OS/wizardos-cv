@@ -88,3 +88,7 @@ Content remains visible with JavaScript disabled. Process steps become a readabl
 ## Attribution
 
 Built on AstroWind. Its MIT license is retained in LICENSE.md. Original project illustrations and portfolio-specific code were created for this portfolio.
+
+## Development catalogue
+
+Web projects live at /en/work/ and /es/work/. The homepage keeps three featured cases. Mobile is prepared as an empty section; add verified app details before publishing any app cards. Historical project descriptions and imagery come from https://wizardoscv.netlify.app/html/portfolio-grid. Tropix groups its three websites. Images are imported locally and optimized with Astro. Dates and roles absent from the source are omitted.

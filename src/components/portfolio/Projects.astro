@@ -1,7 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
-import { copy, projects, type Language } from '~/data/portfolio';
-import ProjectArt from './ProjectArt.astro';
+import { copy, featured as projects, archiveImages, type Language } from '~/data/portfolio';
+import ProjectVisual from './ProjectVisual.astro';
 interface Props {
   lang: Language;
 }
@@ -13,11 +13,14 @@ const t = copy[lang];
   <div class="container">
     <div class="section-top">
       <div class="section-heading">
-        <p class="eyebrow">{t.workLabel}</p><h2 data-reveal>
+        <p class="eyebrow">Development · Web</p><h2 data-reveal>
           {t.workTitle.split('\n').map((line) => <span>{line}</span>)}
         </h2>
       </div><p class="section-description">{t.workIntro}</p>
     </div>
+    <nav class="development-nav" aria-label="Development">
+      <a href={`/${lang}/work/`}>Web</a><a href={`/${lang}/work/#mobile`}>Mobile</a>
+    </nav>
     <div class="project-list">
       {
         projects.map((project, i) => (
@@ -27,7 +30,7 @@ const t = copy[lang];
               href={`/${lang}/work/${project.slug}/`}
               aria-label={project.name + ' — ' + t.caseLink}
             >
-              <ProjectArt kind={project.kind} id={'work-' + project.slug} />
+              <ProjectVisual project={project} lang={lang} id={'work-' + project.slug} />
             </a>
             <div class="work-card-copy">
               <div class="project-meta">
@@ -51,10 +54,11 @@ const t = copy[lang];
                 <Icon name="tabler:arrow-up-right" aria-hidden="true" />
               </a>
             </div>
-            <p class="art-disclaimer">{t.concept}</p>
+            <p class="art-disclaimer">{archiveImages[project.slug] ? t.archiveCaption : t.concept}</p>
           </article>
         ))
       }
     </div>
+    <a class="button button-outline" href={`/${lang}/work/`}>{t.allWeb}</a>
   </div>
 </section>
