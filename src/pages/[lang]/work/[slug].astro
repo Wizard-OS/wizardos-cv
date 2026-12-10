@@ -43,7 +43,9 @@ const next = projects[(projects.findIndex((p) => p.slug === project.slug) + 1) %
     </figure>
     <section class="case-content section container">
       <div class="case-sidebar">
-        <p class="eyebrow">{t.caseLabel}</p><h2>{project.name}</h2><h3>{t.stack}</h3><div class="skill-tags">
+        <p class="eyebrow">{t.caseLabel}</p><h2>{project.name}</h2>{project.stack.length > 0 && <h3>{t.stack}</h3>}<div
+          class="skill-tags"
+        >
           {project.stack.map((item) => <span>{item}</span>)}
         </div>
       </div>

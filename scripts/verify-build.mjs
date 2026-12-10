@@ -21,6 +21,12 @@ const routes = [
         'ujatc',
         'jit',
         'la-estancia',
+        'archivo-nacional',
+        'biblioteca-uci',
+        'redcuba',
+        'facultad-1-uci',
+        'hospital-frank-pais',
+        'imperasfalt',
       ].map((slug) => 'work/' + slug + '/'),
     ].map((route) => lang + '/' + route)
   ),
@@ -39,7 +45,7 @@ for (const route of routes) {
   checks += 2;
   if (route === 'en/work/' || route === 'es/work/') {
     assert.ok(html.includes('id="web"') && html.includes('id="mobile"'), 'Development categories missing');
-    assert.equal((html.match(/<article(?:\s|>)/g) || []).length, 11, 'Web catalogue has 11 cases');
+    assert.equal((html.match(/<article(?:\s|>)/g) || []).length, 17, 'Web catalogue has 17 cases');
     checks += 2;
   }
   for (const match of html.matchAll(/<img[^>]+src="([^"]+)"/g)) {

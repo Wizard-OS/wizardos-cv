@@ -8,6 +8,17 @@ export const profile = {
 };
 export const copy = {
   en: {
+    graphicTitle: 'Graphic Design',
+    graphicIntro:
+      'I designed these travel promotions and gift card graphics, combining photography, typography, and composition for digital formats.',
+    graphicOpen: 'View full image',
+    graphicLabels: [
+      'Costa Mujeres · Planet Hollywood Beach Resort Cancún',
+      'Costa Mujeres · Majestic Elegance',
+      'Gift cards · Fortnite, Google Play & Amazon',
+      'Gift cards · Apex Legends, Roblox & Netflix',
+      'Gift cards · PlayStation, Disney+, Apple & Google Play',
+    ],
     nav: ['Development', 'About', 'Services', 'Experience', 'Articles'],
     contact: 'Let’s talk',
     skip: 'Skip to content',
@@ -133,6 +144,17 @@ export const copy = {
     disciplinesLabel: 'Areas of expertise',
   },
   es: {
+    graphicTitle: 'Diseño gráfico',
+    graphicIntro:
+      'Diseñé estas promociones turísticas y piezas de tarjetas de regalo, combinando fotografía, tipografía y composición para formatos digitales.',
+    graphicOpen: 'Ver imagen completa',
+    graphicLabels: [
+      'Costa Mujeres · Planet Hollywood Beach Resort Cancún',
+      'Costa Mujeres · Majestic Elegance',
+      'Tarjetas de regalo · Fortnite, Google Play y Amazon',
+      'Tarjetas de regalo · Apex Legends, Roblox y Netflix',
+      'Tarjetas de regalo · PlayStation, Disney+, Apple y Google Play',
+    ],
     nav: ['Development', 'Sobre mí', 'Servicios', 'Experiencia', 'Artículos'],
     contact: 'Hablemos',
     skip: 'Saltar al contenido',
@@ -653,10 +675,220 @@ export const projects: readonly Project[] = [
       ],
     },
   },
+  {
+    slug: 'archivo-nacional',
+    name: 'Archivo Nacional de Cuba',
+    company: 'Archivo Nacional de Cuba',
+    kind: 'archive',
+    period: '',
+    stack: [],
+    en: {
+      category: 'Web design',
+      title: 'National Archives of Cuba',
+      summary: 'Website interface design, prototyping, and page layout for Archivo Nacional de Cuba.',
+      role: 'UI design, prototyping & page layout',
+      context:
+        'This project presents my interface design work for Archivo Nacional de Cuba, from visual proposals and prototypes to the page layouts shown in the gallery.',
+      contributions: [
+        'I designed the website interface and its visual presentation.',
+        'I created prototypes to define the page structure and layout.',
+        'I implemented the web page layouts, translating the designs into the interface.',
+      ],
+    },
+    es: {
+      category: 'Diseño web',
+      title: 'Archivo Nacional de Cuba',
+      summary: 'Diseño de interfaz, prototipado y maquetación del sitio de Archivo Nacional de Cuba.',
+      role: 'Diseño de interfaz, prototipado y maquetación',
+      context:
+        'Este proyecto reúne mi trabajo de diseño de interfaz para Archivo Nacional de Cuba, desde las propuestas visuales y los prototipos hasta la maquetación de las páginas que se muestran en la galería.',
+      contributions: [
+        'Diseñé la interfaz y la presentación visual del sitio.',
+        'Elaboré prototipos para definir la estructura y la distribución del contenido.',
+        'Realicé la maquetación de las páginas, trasladando los diseños a la interfaz.',
+      ],
+    },
+  },
+  {
+    slug: 'biblioteca-uci',
+    name: 'Biblioteca UCI',
+    company: 'Biblioteca UCI',
+    kind: 'archive',
+    period: '',
+    stack: [],
+    en: {
+      category: 'Web design',
+      title: 'UCI library website',
+      summary: 'Website interface design, prototyping, and page layout for Biblioteca UCI.',
+      role: 'UI design, prototyping & page layout',
+      context:
+        'This project presents my interface design work for Biblioteca UCI, from visual proposals and prototypes to the page layouts shown in the gallery.',
+      contributions: [
+        'I designed the website interface and its visual presentation.',
+        'I created prototypes to define the page structure and layout.',
+        'I implemented the web page layouts, translating the designs into the interface.',
+      ],
+    },
+    es: {
+      category: 'Diseño web',
+      title: 'Sitio web de la Biblioteca UCI',
+      summary: 'Diseño de interfaz, prototipado y maquetación del sitio de Biblioteca UCI.',
+      role: 'Diseño de interfaz, prototipado y maquetación',
+      context:
+        'Este proyecto reúne mi trabajo de diseño de interfaz para Biblioteca UCI, desde las propuestas visuales y los prototipos hasta la maquetación de las páginas que se muestran en la galería.',
+      contributions: [
+        'Diseñé la interfaz y la presentación visual del sitio.',
+        'Elaboré prototipos para definir la estructura y la distribución del contenido.',
+        'Realicé la maquetación de las páginas, trasladando los diseños a la interfaz.',
+      ],
+    },
+  },
+  {
+    slug: 'redcuba',
+    name: 'Buscador REDCUBA v2',
+    company: 'Buscador REDCUBA v2',
+    kind: 'archive',
+    period: '',
+    stack: [],
+    en: {
+      category: 'Web design',
+      title: 'REDCUBA v2 search interface',
+      summary: 'Website interface design, prototyping, and page layout for Buscador REDCUBA v2.',
+      role: 'UI design, prototyping & page layout',
+      context:
+        'This project presents my interface design work for Buscador REDCUBA v2, from visual proposals and prototypes to the page layouts shown in the gallery.',
+      contributions: [
+        'I designed the website interface and its visual presentation.',
+        'I created prototypes to define the page structure and layout.',
+        'I implemented the web page layouts, translating the designs into the interface.',
+      ],
+    },
+    es: {
+      category: 'Diseño web',
+      title: 'Interfaz del buscador REDCUBA v2',
+      summary: 'Diseño de interfaz, prototipado y maquetación del sitio de Buscador REDCUBA v2.',
+      role: 'Diseño de interfaz, prototipado y maquetación',
+      context:
+        'Este proyecto reúne mi trabajo de diseño de interfaz para Buscador REDCUBA v2, desde las propuestas visuales y los prototipos hasta la maquetación de las páginas que se muestran en la galería.',
+      contributions: [
+        'Diseñé la interfaz y la presentación visual del sitio.',
+        'Elaboré prototipos para definir la estructura y la distribución del contenido.',
+        'Realicé la maquetación de las páginas, trasladando los diseños a la interfaz.',
+      ],
+    },
+  },
+  {
+    slug: 'facultad-1-uci',
+    name: 'Facultad 1 UCI',
+    company: 'Facultad 1 UCI',
+    kind: 'archive',
+    period: '',
+    stack: [],
+    en: {
+      category: 'Web design',
+      title: 'Faculty 1 at UCI',
+      summary: 'Website interface design, prototyping, and page layout for Facultad 1 UCI.',
+      role: 'UI design, prototyping & page layout',
+      context:
+        'This project presents my interface design work for Facultad 1 UCI, from visual proposals and prototypes to the page layouts shown in the gallery.',
+      contributions: [
+        'I designed the website interface and its visual presentation.',
+        'I created prototypes to define the page structure and layout.',
+        'I implemented the web page layouts, translating the designs into the interface.',
+      ],
+    },
+    es: {
+      category: 'Diseño web',
+      title: 'Facultad 1 de la UCI',
+      summary: 'Diseño de interfaz, prototipado y maquetación del sitio de Facultad 1 UCI.',
+      role: 'Diseño de interfaz, prototipado y maquetación',
+      context:
+        'Este proyecto reúne mi trabajo de diseño de interfaz para Facultad 1 UCI, desde las propuestas visuales y los prototipos hasta la maquetación de las páginas que se muestran en la galería.',
+      contributions: [
+        'Diseñé la interfaz y la presentación visual del sitio.',
+        'Elaboré prototipos para definir la estructura y la distribución del contenido.',
+        'Realicé la maquetación de las páginas, trasladando los diseños a la interfaz.',
+      ],
+    },
+  },
+  {
+    slug: 'hospital-frank-pais',
+    name: 'Hospital Frank Pais',
+    company: 'Hospital Frank Pais',
+    kind: 'archive',
+    period: '',
+    stack: [],
+    en: {
+      category: 'Web design',
+      title: 'Hospital Frank País website',
+      summary: 'Website interface design, prototyping, and page layout for Hospital Frank Pais.',
+      role: 'UI design, prototyping & page layout',
+      context:
+        'This project presents my interface design work for Hospital Frank Pais, from visual proposals and prototypes to the page layouts shown in the gallery.',
+      contributions: [
+        'I designed the website interface and its visual presentation.',
+        'I created prototypes to define the page structure and layout.',
+        'I implemented the web page layouts, translating the designs into the interface.',
+      ],
+    },
+    es: {
+      category: 'Diseño web',
+      title: 'Sitio web del Hospital Frank País',
+      summary: 'Diseño de interfaz, prototipado y maquetación del sitio de Hospital Frank Pais.',
+      role: 'Diseño de interfaz, prototipado y maquetación',
+      context:
+        'Este proyecto reúne mi trabajo de diseño de interfaz para Hospital Frank Pais, desde las propuestas visuales y los prototipos hasta la maquetación de las páginas que se muestran en la galería.',
+      contributions: [
+        'Diseñé la interfaz y la presentación visual del sitio.',
+        'Elaboré prototipos para definir la estructura y la distribución del contenido.',
+        'Realicé la maquetación de las páginas, trasladando los diseños a la interfaz.',
+      ],
+    },
+  },
+  {
+    slug: 'imperasfalt',
+    name: 'Imperasfalt',
+    company: 'Imperasfalt',
+    kind: 'archive',
+    period: '',
+    stack: [],
+    en: {
+      category: 'Web design',
+      title: 'Imperasfalt website',
+      summary: 'Website interface design, prototyping, and page layout for Imperasfalt.',
+      role: 'UI design, prototyping & page layout',
+      context:
+        'This project presents my interface design work for Imperasfalt, from visual proposals and prototypes to the page layouts shown in the gallery.',
+      contributions: [
+        'I designed the website interface and its visual presentation.',
+        'I created prototypes to define the page structure and layout.',
+        'I implemented the web page layouts, translating the designs into the interface.',
+      ],
+    },
+    es: {
+      category: 'Diseño web',
+      title: 'Sitio web de Imperasfalt',
+      summary: 'Diseño de interfaz, prototipado y maquetación del sitio de Imperasfalt.',
+      role: 'Diseño de interfaz, prototipado y maquetación',
+      context:
+        'Este proyecto reúne mi trabajo de diseño de interfaz para Imperasfalt, desde las propuestas visuales y los prototipos hasta la maquetación de las páginas que se muestran en la galería.',
+      contributions: [
+        'Diseñé la interfaz y la presentación visual del sitio.',
+        'Elaboré prototipos para definir la estructura y la distribución del contenido.',
+        'Realicé la maquetación de las páginas, trasladando los diseños a la interfaz.',
+      ],
+    },
+  },
 ];
 export const featured = projects.slice(0, 3);
 export const mobileProjects: readonly Project[] = [];
 export const archiveImages: Record<string, { id: string; title: string }[]> = {
+  'archivo-nacional': [{ id: 'archivo-nacional', title: 'Archivo Nacional de Cuba' }],
+  'biblioteca-uci': [{ id: 'biblioteca-uci', title: 'Biblioteca UCI' }],
+  redcuba: [{ id: 'redcuba', title: 'Buscador REDCUBA v2' }],
+  'facultad-1-uci': [{ id: 'facultad-1-uci', title: 'Facultad 1 UCI' }],
+  'hospital-frank-pais': [{ id: 'hospital-frank-pais', title: 'Hospital Frank Pais' }],
+  imperasfalt: [{ id: 'imperasfalt', title: 'Imperasfalt' }],
   tropix: [
     { id: '01', title: 'Tropix Media & Entertainment' },
     { id: '06', title: 'Tropix Digitization Center' },
