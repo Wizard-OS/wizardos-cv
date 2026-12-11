@@ -29,7 +29,9 @@ const t = copy[lang];
         projects.map((project, i) => (
           <figure class="hero-project" data-hero-card>
             <a href={`/${lang}/work/${project.slug}/`} aria-label={project.name + ' — ' + t.caseLink}>
-              <ProjectVisual project={project} lang={lang} id={'hero-' + project.slug} />
+              <div aria-hidden="true">
+                <ProjectVisual project={project} lang={lang} id={'hero-' + project.slug} />
+              </div>
               <div class="hero-project-overlay">
                 <div>
                   <span>{project[lang].category}</span>

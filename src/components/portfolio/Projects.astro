@@ -32,7 +32,9 @@ const t = copy[lang];
               href={`/${lang}/work/${project.slug}/`}
               aria-label={project.name + ' — ' + t.caseLink}
             >
-              <ProjectVisual project={project} lang={lang} id={'work-' + project.slug} />
+              <div aria-hidden="true">
+                <ProjectVisual project={project} lang={lang} id={'work-' + project.slug} />
+              </div>
             </a>
             <div class="work-card-copy">
               <div class="project-meta">

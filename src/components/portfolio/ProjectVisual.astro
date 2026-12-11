@@ -20,9 +20,13 @@ const src = asset && images['/src/assets/images/projects/' + asset.id + '.jpg']?
   src ? (
     <Image
       src={src}
+      width={full ? undefined : 1000}
+      height={full ? undefined : 714}
+      fit="cover"
+      position="top"
       alt={asset.title + copy[lang].archiveAlt}
       widths={full ? [600, 1000, 1400] : [400, 700, 1000]}
-      sizes="(max-width: 800px) 90vw, 1000px"
+      sizes={full ? '(max-width: 800px) 90vw, 1184px' : '(max-width: 800px) 90vw, 560px'}
       format="webp"
       class:list={['archive-image', { 'archive-full': full }]}
       loading="lazy"

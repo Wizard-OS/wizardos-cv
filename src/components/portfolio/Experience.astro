@@ -25,7 +25,7 @@ const t = copy[lang];
           <div>
             <p class="job-company">
               {job.company}
-              {job.current && <span class="current-dot" aria-label={t.present} />}
+              {job.current && <span class="current-dot" aria-hidden="true" />}
             </p>
             <h3>{job[lang].role}</h3>
           </div>
